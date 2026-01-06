@@ -50,5 +50,5 @@ Response
 
 
 
-#run_prompt("planning/prompts/planning_v3.md", "planning_v3")
-run_prompt("implementation/prompts/implementation_v3.md", "implementation_v3")
+#run_prompt("planning/prompts/planning_v4.md", "planning_v4")
+run_prompt("implementation/prompts/implementation_v4.md", "implementation_v4")
